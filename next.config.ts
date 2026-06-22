@@ -4,6 +4,9 @@ const nextConfig = {
   images: {
     unoptimized: true, // Static exports don't support the default Image Optimization
   },
+  turbopack: {
+    root: __dirname,
+  },
 };
 
 export default nextConfig;
